@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidad / Privacy Policy — BudgetManager</title>
+  <meta name="description" content="Política de privacidad de BudgetManager (EVG Labs) para Windows y Android." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true">BM</span>
+        <span>BudgetManager</span>
+      </a>
+      <nav class="nav-links" aria-label="Language">
+        <a class="pill" href="#es">Español</a>
+        <a class="pill" href="#en">English</a>
+      </nav>
+    </header>
+
+    <article class="card" id="es" lang="es">
+      <span class="lang-badge">Español</span>
+      <h1>Política de Privacidad — BudgetManager</h1>
+      <p class="meta">
+        <strong>Responsable / Editor:</strong> EVG Labs (Enrique Veliz)<br />
+        <strong>Identificador de la app:</strong> <code>dev.evglabs.budgetmanager</code><br />
+        <strong>Fecha de vigencia:</strong> 23 de diciembre de 2026<br />
+        <strong>Contacto:</strong> <a href="mailto:enrique.veliz.dev@gmail.com">enrique.veliz.dev@gmail.com</a>
+      </p>
+
+      <h2>1. Enfoque 100% local-first</h2>
+      <p>
+        BudgetManager está diseñada para funcionar completamente sin conexión y sin servidores propios. Todos los datos que
+        registras (perfiles, presupuestos mensuales, ingresos, gastos fijos, consumos, categorías, etiquetas y preferencias)
+        se almacenan exclusivamente en bases de datos <strong>SQLite locales</strong> dentro de tu dispositivo.
+      </p>
+      <p>
+        EVG Labs <strong>no recopila, no transmite, no vende ni comparte</strong> tu información financiera o personal con
+        terceros. La aplicación no incluye publicidad, SDKs de seguimiento, analítica ni telemetría.
+      </p>
+
+      <h2>2. Respaldos manuales (<code>.db</code>)</h2>
+      <p>
+        Puedes exportar o importar copias de seguridad manuales de tu base de datos cuando lo desees. BudgetManager solo
+        accede a los archivos que tú seleccionas explícitamente mediante los selectores nativos de Windows o Android.
+      </p>
+
+      <h2>3. Sincronización opcional con Google Drive</h2>
+      <p>
+        La sincronización en la nube es estrictamente <strong>opcional (<em>opt-in</em>)</strong> por perfil y puede
+        desconectarse en cualquier momento desde Configuración sin perder tus datos locales.
+      </p>
+      <ul>
+        <li>
+          <strong>Permiso mínimo:</strong> BudgetManager solicita únicamente el scope
+          <code>https://www.googleapis.com/auth/drive.appdata</code>. Este permiso limita el acceso a la carpeta oculta
+          de la aplicación (<code>appDataFolder</code>) en tu propio Google Drive; la app <strong>no puede ver, leer ni
+          modificar</strong> ningún otro archivo o carpeta de tu Drive.
+        </li>
+        <li>
+          <strong>Uso de los datos:</strong> los archivos de respaldo y metadatos asociados se utilizan únicamente para
+          guardar, restaurar y sincronizar tus presupuestos entre tus propios dispositivos.
+        </li>
+        <li>
+          <strong>Credenciales y tokens:</strong> los tokens OAuth se almacenan únicamente en el almacén seguro nativo de
+          tu dispositivo (<code>SecureStorage</code> en Windows y Android Keystore), nunca en bases SQLite ni en servidores
+          externos de EVG Labs.
+        </li>
+        <li>
+          <strong>Correo electrónico de la cuenta Google:</strong> en Android, el correo asociado puede mostrarse
+          localmente en la interfaz para que sepas qué cuenta está vinculada; nunca se envía a servidores propios.
+        </li>
+      </ul>
+      <p>
+        El uso y la transferencia por parte de BudgetManager de la información recibida de las API de Google se ajustan a
+        la <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer" target="_blank">Política de datos de usuario de los servicios de API de Google</a>,
+        incluidos los requisitos de <strong>Uso limitado (<em>Limited Use</em>)</strong>.
+      </p>
+
+      <h2>4. Retención y eliminación de datos</h2>
+      <ul>
+        <li><strong>Eliminar un perfil:</strong> borra inmediatamente su archivo SQLite local en el dispositivo. Si tiene un respaldo vinculado en Google Drive, puedes optar por eliminarlo también desde el mismo cuadro de confirmación.</li>
+        <li><strong>Desinstalar la aplicación:</strong> elimina todos los datos locales almacenados por la app en tu dispositivo.</li>
+        <li><strong>Revocar acceso a Google Drive:</strong> puedes desconectar la sincronización dentro de la app o revocar el permiso en cualquier momento desde <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer" target="_blank">myaccount.google.com/permissions</a>.</li>
+      </ul>
+
+      <h2>5. Privacidad de menores</h2>
+      <p>
+        BudgetManager no recopila intencionalmente datos personales de menores de 13 años (ni de ningún usuario en general),
+        ya que todos los datos permanecen bajo el control local del usuario.
+      </p>
+
+      <h2>6. Cambios a esta política y contacto</h2>
+      <p>
+        Si actualizamos esta política en futuras versiones, publicaremos la versión revisada en esta misma URL indicando la
+        nueva fecha de vigencia. Para cualquier consulta, escríbenos a
+        <a href="mailto:enrique.veliz.dev@gmail.com">enrique.veliz.dev@gmail.com</a>.
+      </p>
+    </article>
+
+    <article class="card" id="en" lang="en">
+      <span class="lang-badge">English</span>
+      <h1>Privacy Policy — BudgetManager</h1>
+      <p class="meta">
+        <strong>Publisher:</strong> EVG Labs (Enrique Veliz)<br />
+        <strong>App identifier:</strong> <code>dev.evglabs.budgetmanager</code><br />
+        <strong>Effective date:</strong> December 23, 2026<br />
+        <strong>Contact:</strong> <a href="mailto:enrique.veliz.dev@gmail.com">enrique.veliz.dev@gmail.com</a>
+      </p>
+
+      <h2>1. 100% Local-First Design</h2>
+      <p>
+        BudgetManager is built to work fully offline with no proprietary backend servers. All data you create (profiles,
+        monthly budgets, income, fixed expenses, transactions, categories, tags, and preferences) is stored exclusively in
+        <strong>local SQLite databases</strong> on your device.
+      </p>
+      <p>
+        EVG Labs <strong>does not collect, transmit, sell, or share</strong> your financial or personal information with
+        third parties. The app contains no ads, tracking SDKs, analytics, or telemetry.
+      </p>
+
+      <h2>2. Manual Backups (<code>.db</code>)</h2>
+      <p>
+        You may export or import manual database backups at any time. BudgetManager only accesses files that you
+        explicitly choose through the native Windows or Android file pickers.
+      </p>
+
+      <h2>3. Optional Google Drive Sync</h2>
+      <p>
+        Cloud sync is strictly <strong>opt-in</strong> per profile and can be disconnected at any time in Settings
+        without losing any local data.
+      </p>
+      <ul>
+        <li>
+          <strong>Least-privilege scope:</strong> BudgetManager requests only the
+          <code>https://www.googleapis.com/auth/drive.appdata</code> scope. This restricts access exclusively to the app's
+          hidden folder (<code>appDataFolder</code>) in your own Google Drive; the app <strong>cannot view, read, or
+          modify</strong> any other files or folders in your Drive.
+        </li>
+        <li>
+          <strong>Purpose of use:</strong> backup files and metadata are used solely to store, restore, and synchronize
+          your budgets across your own devices.
+        </li>
+        <li>
+          <strong>Credentials and tokens:</strong> OAuth tokens are stored solely in your device's native secure storage
+          (<code>SecureStorage</code> on Windows and Android Keystore), never in SQLite or on EVG Labs servers.
+        </li>
+        <li>
+          <strong>Google account email:</strong> on Android, the linked account email may be displayed locally in the UI
+          so you can confirm which account is connected; it is never sent to proprietary servers.
+        </li>
+      </ul>
+      <p>
+        BudgetManager's use and transfer of information received from Google APIs will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer" target="_blank">Google API Services User Data Policy</a>,
+        including the <strong>Limited Use</strong> requirements.
+      </p>
+
+      <h2>4. Data Retention and Deletion</h2>
+      <ul>
+        <li><strong>Deleting a profile:</strong> immediately removes its local SQLite database file on your device. If linked to a Google Drive backup, you may also choose to delete the remote backup in the same confirmation dialog.</li>
+        <li><strong>Uninstalling the app:</strong> removes all locally stored app data from your device.</li>
+        <li><strong>Revoking Google Drive access:</strong> you may disconnect sync inside the app or revoke permissions at any time at <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer" target="_blank">myaccount.google.com/permissions</a>.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        BudgetManager does not knowingly collect personal information from children under 13 (or from any user), since
+        all data remains locally under the user's control.
+      </p>
+
+      <h2>6. Changes to This Policy and Contact</h2>
+      <p>
+        If we update this policy in future versions, the revised version will be published at this same URL with an
+        updated effective date. For any questions, contact
+        <a href="mailto:enrique.veliz.dev@gmail.com">enrique.veliz.dev@gmail.com</a>.
+      </p>
+    </article>
+
+    <footer>
+      <span>&copy; 2026 EVG Labs — Enrique Veliz</span>
+      <span><a href="./">Home</a> · <a href="mailto:enrique.veliz.dev@gmail.com">enrique.veliz.dev@gmail.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>
